@@ -77,3 +77,6 @@ description: 할일 지킴이 — 사용자(심성욱)가 시작해 놓고 잊�
 
 - 바뀐 항목 (번호·이름·새 상태), 남은 후보·멈춤 수
 - 아침·주간 점검을 끝냈는지 미뤘는지
+
+## 시험·참고
+`tests/` — todo.py 18개 + sessions.py 3개(12-03 추가). 스크립트를 고치면 `python -I -X utf8 -m pytest tests -q`. `evals/evals.json` 상황 문항 · `references/참고한_스킬.md` 비교한 공개 스킬.
